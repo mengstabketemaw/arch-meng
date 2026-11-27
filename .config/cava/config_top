@@ -1,0 +1,26 @@
+[general]
+framerate = 60
+bars = 0
+
+[input]
+method = pulse
+source = auto
+
+[output]
+method = noncurses
+orientation = top
+
+[color]
+gradient = 1
+gradient_count = 6
+gradient_color_1 = '#adc6ff'
+gradient_color_2 = '#bfc6dc'
+gradient_color_3 = '#debcdf'
+gradient_color_4 = '#debcdf'
+gradient_color_5 = '#bfc6dc'
+gradient_color_6 = '#adc6ff'
+
+[smoothing]
+noise_reduction = 77
+
+[eq]
