@@ -120,6 +120,8 @@ MEDIA_PKGS=(
     imagemagick
     tesseract
     tesseract-data-eng
+    vlc
+    vlc-plugins-all
 )
 
 # -------------------------------------------------
